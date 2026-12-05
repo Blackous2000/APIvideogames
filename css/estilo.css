@@ -1,0 +1,188 @@
+body {
+    background-color: #10111b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background-color: #191a2b;
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: #a78bfa !important;
+}
+
+/* LOGIN */
+
+.login-body {
+    min-height: 100vh;
+    background-color: #030336;
+}
+
+.login-contenedor {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* MARCO DE INICIO DE SESIÓN */
+
+.login-card {
+    background-color: #202137;
+    padding: 45px;
+    border-radius: 15px;
+    width: 500px;
+    max-width: 100%;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+}
+
+.login-card h1 {
+    color: #a78bfa;
+    text-align: center;
+}
+
+.login-card p {
+    text-align: center;
+    color: #bbb;
+}
+
+/* IMAGEN A LA DERECHA */
+
+.login-imagen img {
+    width: 600px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* BOTONES */
+
+.btn-primary {
+    background-color: #7545dc;
+    border-color: #7545dc;
+}
+
+.btn-primary:hover {
+    background-color: #6035c2;
+}
+
+/* PORTADA */
+
+.hero {
+    padding: 75px 20px;
+    background: linear-gradient(120deg, #24144b, #44218b);
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.hero p {
+    color: #ddd;
+}
+
+/* TARJETAS */
+
+.card {
+    background-color: #202137;
+    color: white;
+    border: 1px solid #343550;
+    border-radius: 12px;
+}
+
+.game-card {
+    height: 100%;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: #a78bfa;
+}
+
+.game-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.game-card .card-body {
+    padding: 18px;
+}
+
+.game-card h5 {
+    color: #b69cff;
+}
+
+/* FORMULARIOS */
+
+.form-control {
+    background-color: #f4f4f8;
+}
+
+.form-control:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 5px #a78bfa;
+}
+
+/* TABLA */
+
+.table {
+    vertical-align: middle;
+}
+
+.table img {
+    width: 55px;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #191a2b;
+    color: #aaa;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .login-contenedor {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .login-card {
+        width: 100%;
+        max-width: 420px;
+        padding: 25px;
+    }
+
+    .login-imagen img {
+        width: 100%;
+        max-width: 420px;
+        height: 250px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero {
+        padding: 45px 15px;
+    }
+}
