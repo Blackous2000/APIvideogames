@@ -11,7 +11,14 @@ document.getElementById("formLogin").onsubmit = function(event) {
 
         window.location.href = "administrador.html";
 
-    } else {
+    } 
+    if (usuario == "Emiliano" && password == "12345") {
+
+        localStorage.setItem("sesion", "activa");
+
+        window.location.href = "administrador.html";
+
+    }else {
 
         document.getElementById("mensaje").innerHTML = "Usuario o contraseña incorrectos.";
 
