@@ -8,8 +8,6 @@ window.onload = function() {
 
 };
 
-
-// MOSTRAR VIDEOJUEGOS DE RAWG
 function mostrarJuegos(juegos) {
 
     var contenedor = document.getElementById("contenedorJuegos");
@@ -34,7 +32,6 @@ function mostrarJuegos(juegos) {
 
 }
 
-// BUSCAR VIDEOJUEGOS EN RAWG
 function buscarJuegos() {
 
     var busqueda = document.getElementById("buscar").value;
@@ -45,8 +42,6 @@ function buscarJuegos() {
 
 }
 
-
-// MOSTRAR VIDEOJUEGOS AGREGADOS POR BLACKGAME
 function cargarJuegosPropios() {
 
     listarVideojuegos().then(function(juegos) {
@@ -55,7 +50,6 @@ function cargarJuegosPropios() {
 
         contenedor.innerHTML = "";
 
-        // FILTRAR REGISTROS INCOMPLETOS
         juegos = juegos.filter(function(juego) {
 
             return juego.nombre &&
