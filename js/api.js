@@ -1,10 +1,8 @@
 var API_KEY = "2d6c56e3929a425092e01068cb791111";
 var API_RAWG = "https://api.rawg.io/api/games";
 
-// API DE MOCKAPI
 var API_MOCK = "https://6b12381f346a7b14ea74bd81.mockapi.io/api/v1/Videojuegos";
 
-// MOSTRAR Y BUSCAR VIDEOJUEGOS EN RAWG
 function obtenerJuegos(busqueda) {
 
     if (busqueda == undefined) {
@@ -21,8 +19,6 @@ function obtenerJuegos(busqueda) {
 
 }
 
-
-// MOSTRAR VIDEOJUEGOS DE MOCKAPI
 function listarVideojuegos() {
 
     return fetch(API_MOCK)
@@ -32,8 +28,6 @@ function listarVideojuegos() {
 
 }
 
-
-// AGREGAR VIDEOJUEGO
 function agregarVideojuego(juego) {
 
     return fetch(API_MOCK, {
@@ -46,8 +40,6 @@ function agregarVideojuego(juego) {
 
 }
 
-
-// EDITAR VIDEOJUEGO
 function actualizarVideojuego(id, juego) {
 
     return fetch(API_MOCK + "/" + id, {
@@ -60,8 +52,6 @@ function actualizarVideojuego(id, juego) {
 
 }
 
-
-// ELIMINAR VIDEOJUEGO
 function eliminarVideojuego(id) {
 
     return fetch(API_MOCK + "/" + id, {
