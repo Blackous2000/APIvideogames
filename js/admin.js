@@ -13,8 +13,6 @@ window.onload = function() {
 
 };
 
-
-// MOSTRAR VIDEOJUEGOS
 function cargarTabla() {
 
     listarVideojuegos().then(function(juegos) {
@@ -42,8 +40,6 @@ function cargarTabla() {
 
 }
 
-
-// GUARDAR VIDEOJUEGO
 function guardarJuego() {
 
     var id = document.getElementById("idJuego").value;
@@ -76,8 +72,6 @@ function guardarJuego() {
 
 }
 
-
-// EDITAR VIDEOJUEGO
 function editarJuego(id) {
 
     listarVideojuegos().then(function(juegos) {
@@ -103,8 +97,6 @@ function editarJuego(id) {
 
 }
 
-
-// ELIMINAR VIDEOJUEGO
 function borrarJuego(id) {
 
     if (confirm("¿Deseas eliminar este videojuego?")) {
@@ -117,8 +109,6 @@ function borrarJuego(id) {
 
 }
 
-
-// LIMPIAR FORMULARIO
 function limpiarFormulario() {
 
     document.getElementById("idJuego").value = "";
@@ -132,8 +122,6 @@ function limpiarFormulario() {
 
 }
 
-
-// CERRAR SESIÓN
 function cerrarSesion() {
 
     localStorage.removeItem("sesion");
